@@ -1,4 +1,4 @@
-# React Forms & Data Fetching Demo 🚀
+# ДЗ React Forms & Data Fetching Demo 🚀
 
 Навчальний проект, що демонструє роботу з формами в React (Controlled vs Uncontrolled) та взаємодію з API за допомогою useEffect.
 
